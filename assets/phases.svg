@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="208" viewBox="0 0 1200 208" role="img" aria-labelledby="name">
+<title id="name">SAPE development phases. The Mind is active, The Body is a separate track, and later phases are planned.</title>
+<rect width="1200" height="208" rx="18" fill="#101524"/>
+<path d="M116 80H1084" fill="none" stroke="#48536c" stroke-dasharray="5 6" stroke-width="2"/>
+<g transform="translate(116 80)" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" fill="#91ead3">
+<circle r="36" fill="#193839" stroke="currentColor" color="#91ead3"/>
+<text y="8" font-family="monospace" font-size="24">01</text><text y="79" font-weight="600" font-size="24" fill="#f0f3ff">The Mind</text>
+<text y="105" font-size="15" letter-spacing="2">ACTIVE</text></g>
+<g transform="translate(358 80)" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" fill="#b5aafa">
+<circle r="36" fill="#302c4b" stroke="currentColor" color="#b5aafa"/>
+<text y="8" font-family="monospace" font-size="24">02</text><text y="79" font-weight="600" font-size="24" fill="#f0f3ff">The Body</text>
+<text y="105" font-size="15" letter-spacing="2">SEPARATE TRACK</text></g>
+<g transform="translate(600 80)" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" fill="#a6b3cf">
+<circle r="36" fill="#1b2336" stroke="currentColor" color="#43506b"/>
+<text y="8" font-family="monospace" font-size="24">03</text><text y="79" font-weight="600" font-size="24" fill="#f0f3ff">The Life</text>
+<text y="105" font-size="15" letter-spacing="2">PLANNED</text></g>
+<g transform="translate(842 80)" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" fill="#a6b3cf">
+<circle r="36" fill="#1b2336" stroke="currentColor" color="#43506b"/>
+<text y="8" font-family="monospace" font-size="24">04</text><text y="79" font-weight="600" font-size="24" fill="#f0f3ff">Individuality</text>
+<text y="105" font-size="15" letter-spacing="2">PLANNED</text></g>
+<g transform="translate(1084 80)" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" fill="#a6b3cf">
+<circle r="36" fill="#1b2336" stroke="currentColor" color="#43506b"/>
+<text y="8" font-family="monospace" font-size="24">05</text><text y="79" font-weight="600" font-size="24" fill="#f0f3ff">The Ecosystem</text>
+<text y="105" font-size="15" letter-spacing="2">PLANNED</text></g>
+</svg>
