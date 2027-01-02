@@ -12,4 +12,8 @@
 | **4 · Individuality** | Planned comparative research. | Which choices remain recognizable across comparable situations after different histories? |
 | **5 · The Ecosystem** | Planned exploration of devices, agents and specialized applications. | Which capabilities transfer, and what safeguards would each setting require? |
 
-The next research proposal compares how two independently developed profiles handle the same new problem. The [development view](assets/development.png) shows what can already be counted and where evidence is sparse.
+## Next experiment · Does experience change a later choice?
+
+A narrow, read-only Mind–Body interface is available for testing. The mind can continue independently. Expression quality and real-time interaction remain open questions.
+
+The next cognitive study awaits independently sealed cases. It will compare ordinary retrieval, a learned preference and an otherwise identical system with that preference disabled. [See the evidence and decision criteria](AGI_RESEARCH.md).

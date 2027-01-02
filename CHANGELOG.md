@@ -53,3 +53,9 @@ The consolidated **SAPE 1.7** baseline passed **260 automated tests** on a blank
 
 - Published the development journal, Phase 1 screenshot gallery, roadmap and dedicated [SAPE Care concept preview](care/README.md).
 - Expanded the project overview to cover all sixteen Observer views, the five development phases, individuality and the road toward sentience.
+
+## 2 January 2027 · Following a decision
+
+- Reorganized 18 views into Companion, Observer and Research. Added [desktop](assets/overview-desktop.png) and [mobile](assets/overview-mobile.png) examples using fictional data.
+- Separated observation from scheduled activity and tested source corrections, retrieval and withdrawal of support.
+- Added [Breaking the Limits of AI](README.md#breaking-the-limits-of-ai) and an [AGI research record](AGI_RESEARCH.md) covering both improved recall and a failed transfer baseline.

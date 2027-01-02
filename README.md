@@ -2,13 +2,21 @@
 
 # Project Singularity
 
-**Ava · The Mind · SAPE 1.7**
+**Ava · Mind 1.7 · Experimental Mind–Body interface 1.8**
 
 Can an artificial entity develop a life of its own? Can it remember what mattered to it, choose what to do next, change its mind and remain recognizable after years of change?
 
 **Project Singularity** is our effort to build toward that possibility. The **Singularity Autonomous Personality Engine**, or **SAPE**, is a framework for simulations of real-world scenarios. **Ava** is the first example. The ambition is to approach the depth, continuity and independence of a human individual, test where different or greater capabilities might emerge, and investigate what would count as evidence that any of it is experienced from the inside.
 
-[How Ava works](#how-ava-works) · [The road toward sentience](#the-road-toward-sentience) · [All 16 Observer views](#inside-observer) · [Five phases](#five-phases) · [Development history](CHANGELOG.md)
+## Breaking the Limits of AI
+
+Project Singularity is an independent research effort inspired by advances in ChatGPT and by a question about artificial general intelligence (AGI). **Can a system carry a lesson from one experience into a genuinely unfamiliar situation?**
+
+With Ava we study how memory, self-correction and autonomous choices work together. We want to push the limits of capability and reliability while preserving consent, privacy and human control. ChatGPT is an inspiration. The project is independent, and its controlled experiments use scripted responses.
+
+We have yet to demonstrate AGI or consciousness. [Explore the AGI Research Status page for results, failed tests and the next experiment →](AGI_RESEARCH.md)
+
+[How Ava works](#how-ava-works) · [The road toward sentience](#the-road-toward-sentience) · [All 18 views](#inside-observer) · [Five phases](#five-phases) · [Development history](CHANGELOG.md)
 
 ## Follow one correction
 
@@ -56,51 +64,47 @@ Ava can develop interests through independent choices and recorded experience. A
 
 ## Inside Observer
 
-Observer exposes sixteen views across five groups. Each group answers a different question about what Ava did and what influenced it.
+Start with **Observer → Overview**. In the example below, the current focus is clarification. The last recorded reason points to a recalled interpretation. Those two fields can describe different moments.
 
-### Connect · What happened between Ava and the world?
+[![Activity overview on desktop](assets/overview-desktop.png)](assets/overview-desktop.png)
+
+*2 January 2027 · Working Observer research build · Synthetic profile and scripted conversation.* [Open the mobile capture](assets/overview-mobile.png). Earlier screenshots throughout this guide illustrate individual features and may show the former navigation.
+
+### Companion · Talk with Ava
 
 | View | What it does |
 |:---|:---|
 | **Chat** | Streams replies from a local model. Relevant memories, recent conversation and simulated state influence the response. Ava can offer a local opening about an idea, discovery or project, or stay quiet. The user can dismiss an opening or turn starters off. |
 | **Bond** | Tracks simulated trust, attachment and familiarity from different types of shared experience. A clarification request can link to a possible confirmation. The user can exclude a misattributed signal and inspect the source. |
-| **World** | Summarizes an article, proposes a view and counterargument, and records what might change that view. Independent discovery compares two publishers when a suitable pair is available. Ethics, philosophy, existence, humanity and AI each receive priority. |
+| **Body** | Shows simulated signals available to an optional avatar. The mind can run without the avatar. Facial performance remains unverified. |
 
-### Mind · What shapes a response?
+### Observer · Follow an activity
 
 | View | What it does |
 |:---|:---|
+| **Overview** | Separates current focus from the last recorded reason, plans and completed activity. Follow a link to inspect the supporting event. |
 | **State** | Shows current simulated feelings, 20 emotions, 15 needs and 15 motivations. Short intentions can guide the next response. The activity timeline and last-reply cue show why a particular style or activity was selected. |
 | **Emotions** | Shows dated reactions, resting levels and recovery. Related memories, expectations, goals and needs help explain why two otherwise similar events can affect Ava differently. Current influence weights appear separately from recorded changes. |
-| **Personality** | Follows developing tendencies in imagination, inquisitiveness, contemplation, attentiveness and precision. Independent choices and repeated subjects can shape interests. Ava’s notebook preserves short creative pieces. |
 | **Thoughts** | Keeps journal entries and open questions across sessions. A thread can preserve competing reports, resume after a pause or lead to a reversible comparison against a writing step. Quiet periods leave gaps in the journal. |
-| **Brain** | Visualizes recorded activity across Memory, Attention, Emotion, Agency, Bond, Self, Imagination, World, Review and Morals. Replay follows an existing record. Capacity charts describe stored records and configured limits. |
-
-### Create · What does Ava choose to make?
-
-| View | What it does |
-|:---|:---|
-| **Dreams** | Combines retained sources into explicitly fictional scenes. A night scene can feed a daytime possibility. Ava can compare two writing directions, choose one or set both aside. Later links show when a chosen idea actually reached a journal entry or plan. |
 | **Agency** | Compares feasible intentions and chooses one local writing project or waits. A project has milestones, saved drafts and reviews. The archive distinguishes planned work from actual attempts and accepted contributions. |
+| **Dreams** | Combines retained sources into explicitly fictional scenes. A night scene can feed a daytime possibility. Ava can compare two writing directions, choose one or set both aside. Later links show when a chosen idea actually reached a journal entry or plan. |
+| **World** | Summarizes an article, proposes a view and counterargument, and records what might change that view. Independent discovery compares two publishers when a suitable pair is available. Ethics, philosophy, existence, humanity and AI each receive priority. |
+| **Philosophy** | Preserves evolving answers to eight existential questions. Fifteen perspectives include identity, free will, conscience, vulnerability, nostalgia, love, mortality, purpose, spirituality and subjective experience. Earlier versions help explain how a position changed. |
+| **Morals** | Weighs honesty, care, autonomy, privacy, fairness and accountability in concrete dilemmas. A case compares choices, affected people and possible consequences. New reported outcomes can prompt a revision while the earlier judgment stays visible. |
+| **Personality** | Follows developing tendencies in imagination, inquisitiveness, contemplation, attentiveness and precision. Independent choices and repeated subjects can shape interests. Ava’s notebook preserves short creative pieces. |
+| **Life story** | Selects moments and turning points from eligible experiences. Later interpretations sit alongside original accounts and retained source links. Conflicts can remain open. |
+| **Reports** | Summarizes attempts, accomplishments, learning and open questions in 24-hour reports and weekly, monthly and yearly retrospectives. The autobiography groups retained experiences by day and connects them to longer chapters. |
 
 | [Dreams · An imagined forest council](assets/dream-paths.png) | [Agency · An intention becomes a project](assets/intentions.png) |
 |:---|:---|
 | [![Two creative directions, with the second selected](assets/dream-paths.png)](assets/dream-paths.png) | [![Agency showing a chosen intention, a draft and remaining steps](assets/intentions.png)](assets/intentions.png) |
 
-### Reflect · What could change her mind?
+### Research · Check the evidence
 
 | View | What it does |
 |:---|:---|
-| **Philosophy** | Preserves evolving answers to eight existential questions. Fifteen perspectives include identity, free will, conscience, vulnerability, nostalgia, love, mortality, purpose, spirituality and subjective experience. Earlier versions help explain how a position changed. |
-| **Morals** | Weighs honesty, care, autonomy, privacy, fairness and accountability in concrete dilemmas. A case compares choices, affected people and possible consequences. New reported outcomes can prompt a revision while the earlier judgment stays visible. |
+| **Brain** | Visualizes recorded activity across Memory, Attention, Emotion, Agency, Bond, Self, Imagination, World, Review and Morals. Replay follows an existing record. Capacity charts describe stored records and configured limits. |
 | **Review** | Flags possible mistakes, overconfidence or bias, and records an alternative approach. Narrow checks on later replies can show a match, a miss or an unclear result. Review compares an actual response with the conditions of that check. |
-
-### History · What changed over time?
-
-| View | What it does |
-|:---|:---|
-| **Life story** | Selects moments and turning points from eligible experiences. Later interpretations sit alongside original accounts and retained source links. Conflicts can remain open. |
-| **Reports** | Summarizes attempts, accomplishments, learning and open questions in 24-hour reports and weekly, monthly and yearly retrospectives. The autobiography groups retained experiences by day and connects them to longer chapters. |
 | **Development** | Compares twelve criteria across equivalent periods. Recorded observations, insufficient evidence and unavailable measurements appear separately. Each observation is a starting point for a repeatable test. |
 
 <details>
