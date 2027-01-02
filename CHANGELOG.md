@@ -1,5 +1,9 @@
 # SAPE development log
 
+## 2 January 2027 · Learning from experience
+
+A fictional inventory study showed how a useful preference can become misleading after conditions change. We retained cumulative evidence after testing two alternatives. In separate scripted writing trials, the system tried a planning cue even after a successful draft. Counterevidence or a withdrawn source removed support. The local model pilot ended without a comparison. The isolated suite passed 285 tests.
+
 [Project overview](README.md) · [Roadmap](ROADMAP.md)
 
 The milestones below follow the project in order, from the first local Ava simulation through the shared workspace and the public showcase.

@@ -2,7 +2,7 @@
 
 # AGI Research Status
 
-**2 January 2027 · Independent research · Scripted, fictional profiles**
+**2 January 2027 · Independent research · Fictional profiles and one local model pilot**
 
 Ava can retrieve a useful memory more reliably in a small set of tests. Whether she can use that memory to make a better decision somewhere new remains open. This distinction guides the next experiment.
 
@@ -31,10 +31,35 @@ In a controlled inventory simulation, we recorded a forecast before checking the
 | Transfer baseline | An early test supplied the lesson. We discarded it as evidence of independent learning. In the corrected run, retrieval returned no selections across 16 transfer probes. | The missing evidence blocked assessment of downstream reasoning. |
 | Observation | A separate scheduler now advances activity while Observer reads published state. Synthetic checks covered polling, commands and privacy barriers. | Slow clients, concurrency under sustained load and live model delays remain open. |
 
-The isolated software suite passed **284 tests**. The [current interface](assets/overview-desktop.png) passed scripted navigation checks at 320, 390 and 1340 pixels. These checks cover software behavior. They cannot measure intelligence, feelings or consciousness.
+## When yesterday’s lesson is wrong
 
-## Next · A test the developers cannot see in advance
+Two displays reported eight items. A history of reliable independent feeds led one fictional profile to trust them. There were nine. The miss weakened the evidence enough for the system to defer next time. Forgetting an essential observation also removed the preference.
 
-An independent evaluator must prepare unseen tasks before the study can begin. We will compare baseline retrieval, the experience-based comparison and the same comparison with its influence disabled. We will count source-grounded choices, harmful reversals and appropriate deferrals. The target is at least seven successful blocks out of eight, at least two more than each control, with correct deferrals and no invalid citations.
+In a later scripted study, using the full history produced **68 correct choices out of 80** with occasional errors and **49 out of 80** when conditions reversed. Always deferring scored 40 in each condition. Correct choices include appropriate deferrals. The system did not get better at predicting the count itself.
 
-**No held-out results yet.** The inventory comparison is an offline experiment. It has not been integrated into live conversation.
+Using only eight recent observations brought the switch forward from decision 33 to 15 in the balanced reversal. With unequal exposure, the same method always deferred.
+
+| Correct choices out of 64 | Full history | Recent eight | Adaptive |
+|---|---:|---:|---:|
+| Gradual change | 33 | 43 | 41 |
+| Clustered errors | 50 | 46 | 48 |
+| Unequal exposure | 24 | 32 | 32 |
+
+The last tie hides a cost. The adaptive rule trusted eight incorrect reports. The recent rule trusted none. We kept the original comparison because no alternative consistently improved decisions.
+
+## Can experience improve a draft?
+
+| Trial | Finding |
+|---|---|
+| Passive observation | All 13 paired worker requests matched. Six scripted drafts showed support appearing and disappearing. Aggregate resource limits were not independently verified. |
+| Corrective reminder | One of five paired probes changed the delivered prompt. A sixth history reversed its preference after restart, but the next draft was outside the budget. |
+| Local model | Two standard drafts of 75 and 60 words passed. There was no prior failure to justify a reminder. No paired quality comparison was possible. |
+| Neutral planning cue | Six scripted histories tested a cue after success. One choice changed. Equal outcomes produced no winner. Contradiction and source withdrawal each removed a preference. |
+
+The planning experiment assigned the order of strategies. It measured whether retained outcomes affected an instruction. Better prose and spontaneous exploration remain unverified.
+
+## Limits of the evidence
+
+An exploratory external evaluation lacked populated experience histories. It failed to assess transfer. The independent held-out study remains paused. These experiments do not establish general intelligence or subjective experience.
+
+The latest isolated software suite passed **285 tests**. The [earlier interface capture](assets/overview-desktop.png) illustrates navigation. It predates the new writing observations.

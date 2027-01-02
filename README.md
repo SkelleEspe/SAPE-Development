@@ -297,13 +297,13 @@ Two displays agree that six items are in stock. They might be independent, or bo
 
 Across four fictional histories, the comparison favored separate feeds when they were more reliable and shared feeds when the results reversed. It withheld a preference when results were tied or evidence was sparse. We supplied the comparison procedure without telling it which feed should win.
 
-**The limit matters.** All 16 decisions deferred. Fourteen outcomes passed verification and two inconsistent counts were quarantined. No later decision tested whether the preference helped. [Inspect the four histories and their measurements](https://github.com/SkelleEspe/SAPE-Development/blob/main/AGI_RESEARCH.md)
+**The limit matters.** All 16 decisions deferred. Fourteen outcomes passed verification and two inconsistent counts were quarantined. A later study tested reliance on new readings, including a case where trusting the report was wrong. [Inspect the four histories and their measurements](https://github.com/SkelleEspe/SAPE-Development/blob/main/AGI_RESEARCH.md)
 
 ## Research status
 
 | Area | Evidence through 2 January 2027 |
 |:---|:---|
-| Software regression checks | 284 isolated tests passed. These check implementation behavior. |
+| Software regression checks | 285 isolated tests passed. These check implementation behavior. |
 | Cognitive coordination | Scripted checks improved from 1/4 to 4/4 across four matched pairs. |
 | Source integrity | 6/8 → 8/8 checks passed, including correction, expiry and forgetting. |
 | Memory retrieval | Relevant results rose from 3/8 to 8/8. Misleading inclusions fell from 8/8 to 0/8. Retrieval latency remains unresolved. |
@@ -324,7 +324,7 @@ flowchart TD
     F -.-> D
 ```
 
-*Solid arrows show the narrow offline pilot. Dotted arrows show the proposed transfer study.* An independent evaluator must prepare unseen cases. The study will compare baseline retrieval, the experience-based candidate and that same candidate with its learned influence switched off. No held-out results are available.
+*Solid arrows show the narrow offline pilot. Dotted arrows show the proposed transfer study.* An independent evaluator must prepare unseen cases. The study will compare baseline retrieval, the experience-based candidate and that same candidate with its learned influence switched off. The study is paused. No valid held-out results are available.
 
 ## Research roadmap
 
@@ -333,8 +333,8 @@ flowchart TD
 | 01 · Foundation | Persistent identity, source-linked memories and simulated personality are implemented. |
 | 02 · Cognitive integration | Shared attention and evidence routes passed bounded tests. |
 | 03 · Independent runtime | Controlled tests separated observation from scheduled activity. |
-| 04 · Experiential learning | The inventory pilot demonstrated a reversible association. |
-| 05 · Generalization | Awaiting independent case preparation for the held-out comparison. |
+| 04 · Experiential learning | In six scripted writing comparisons, one learned choice changed the prompt. Two local model drafts passed on the first attempt, leaving no comparison of writing quality. |
+| 05 · Generalization | External evaluation paused. An exploratory run lacked the experience histories needed to test transfer. |
 | 06 · Adaptive autonomy | Future work will test whether verified learning can improve sustained goals under human control. |
 | 07 · Artificial individuality | Long-term work connects cognitive development with a body, a voice and daily life. |
 

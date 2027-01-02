@@ -12,8 +12,8 @@
 | **4 · Individuality** | Planned comparative research. | Which choices remain recognizable across comparable situations after different histories? |
 | **5 · The Ecosystem** | Planned exploration of devices, agents and specialized applications. | Which capabilities transfer, and what safeguards would each setting require? |
 
-## Next experiment · Does experience change a later choice?
+## What changes after a successful draft?
 
-A narrow, read-only Mind–Body interface is available for testing. The mind can continue independently. Expression quality and real-time interaction remain open questions.
+A planning cue changed one scripted decision when its previous results were stronger. Can that change improve the next piece of writing? A fair test needs matched fictional briefs and an independent assessment of the prose. The first local model trial produced no contrasting outcomes.
 
-The next cognitive study awaits independently sealed cases. It will compare ordinary retrieval, a learned preference and an otherwise identical system with that preference disabled. [See the evidence and decision criteria](AGI_RESEARCH.md).
+External transfer testing is paused. The narrow Mind–Body interface remains separate from this research. [Explore the evidence](AGI_RESEARCH.md).
