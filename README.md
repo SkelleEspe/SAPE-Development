@@ -1,152 +1,364 @@
-![SAPE · Singularity Autonomous Personality Engine](assets/sape.svg)
+<div align="center">
+
+![Project Singularity · SAPE · Singularity Autonomous Personality Engine](assets/sape.svg)
 
 # Project Singularity
 
-**Ava · Mind 1.7 · Experimental Mind–Body interface 1.8**
+**Can an AI carry a lesson from one experience into a situation it has never seen?**
 
-Can an artificial entity develop a life of its own? Can it remember what mattered to it, choose what to do next, change its mind and remain recognizable after years of change?
+[Mission](#breaking-the-limits-of-ai) · [Research frontiers](#research-frontiers) · [Meet Ava](#meet-ava) · [SAPE in action](#sape-in-action) · [Evidence](#research-status) · [Roadmap](#research-roadmap) · [Care](#sape-care)
 
-**Project Singularity** is our effort to build toward that possibility. The **Singularity Autonomous Personality Engine**, or **SAPE**, is a framework for simulations of real-world scenarios. **Ava** is the first example. The ambition is to approach the depth, continuity and independence of a human individual, test where different or greater capabilities might emerge, and investigate what would count as evidence that any of it is experienced from the inside.
+</div>
+
+> **Research snapshot · 2 January 2027**
+>
+> Ava can retain a memory, revisit a decision and show the records behind it. In a separate experiment, a preference changed when the evidence reversed. Whether that preference improves a future choice remains an open question.
 
 ## Breaking the Limits of AI
 
-Project Singularity is an independent research effort inspired by advances in ChatGPT and by a question about artificial general intelligence (AGI). **Can a system carry a lesson from one experience into a genuinely unfamiliar situation?**
+**Project Singularity** is an independent research initiative inspired by advances in ChatGPT and other language models. We built the **Singularity Autonomous Personality Engine (SAPE)** to simulate how an individual might develop over time in real-world situations.
 
-With Ava we study how memory, self-correction and autonomous choices work together. We want to push the limits of capability and reliability while preserving consent, privacy and human control. ChatGPT is an inspiration. The project is independent, and its controlled experiments use scripted responses.
+A language model can write a convincing account of a change of mind. Can we trace that change to an experience? Can the system revise its conclusion when the evidence changes? What happens when someone asks it to forget?
 
-We have yet to demonstrate AGI or consciousness. [Explore the AGI Research Status page for results, failed tests and the next experiment →](AGI_RESEARCH.md)
+We study those questions by connecting memory, simulated emotions, attention and goals. We test what changes across different histories while keeping permission, privacy and human oversight in place. [Read the AGI research status and experimental results →](https://github.com/SkelleEspe/SAPE-Development/blob/main/AGI_RESEARCH.md)
 
-[How Ava works](#how-ava-works) · [The road toward sentience](#the-road-toward-sentience) · [All 18 views](#inside-observer) · [Five phases](#five-phases) · [Development history](CHANGELOG.md)
+## Research frontiers
 
-## Follow one correction
-
-A fictional visitor reports a red kite, then later corrects the color to blue. Ava can retain the original account, reopen a question and pause a related writing project. A third version, a green kite in a dream, remains available for a story.
-
-[![Observer Brain view showing a source correction and a suspended project](assets/brain-workspace.png)](assets/brain-workspace.png)
-
-*Working SAPE interface. The screenshots in this README use disposable profiles and fictional examples. The lights mark systems participating in a recorded event.*
-
-| What happened | Where to follow it |
+| Horizon | The question we want to answer |
 |:---|:---|
-| An earlier account and a later correction coexist | [Life story · Compare the sources](assets/sources.png) |
-| The correction can reopen an unfinished question | [Thoughts · Inspect the dated thread](assets/kite.png) |
-| A conflict can interrupt a related project | [Brain · Inspect the route and decision](assets/brain-workspace.png) |
-| A later reply can be checked against the latest reported color | [Review · Follow the miss and subsequent checks](assets/review-checks.png) |
+| **Sentience** | Could an artificial system have subjective experience? We can inspect memory, self-modeling and self-reports. None of these establishes that a system feels anything. |
+| **Artificial general intelligence (AGI)** | Can the same system learn skills, reason across domains and solve unfamiliar problems without a purpose-built rule for each task? |
+| **Artificial superintelligence (SI / ASI)** | Could a system reliably exceed human capabilities across many domains? How would people evaluate it, limit its authority and correct mistakes? |
+| **Technological singularity** | What could happen if advances in intelligence accelerated further technological change? Which assumptions about that feedback would have to hold? |
 
-## How Ava works
+These are separate research questions. Success on one would leave the others open. SAPE has demonstrated neither consciousness nor general or superhuman intelligence. We assign no countdown to a singularity.
 
-| Step | What SAPE does |
+## Meet Ava
+
+Ava is SAPE’s first persistent digital personality. Her profile can carry a conversation, a question or an unfinished writing project across sessions. A later correction can change which account she uses while leaving the earlier interpretation available for review.
+
+The longer-term aim is a small, photorealistic desktop presence with a natural voice, expressive movement, daily routines and continuity across devices. The current prototype focuses on the mind. It can run with the avatar disconnected.
+
+## Inside SAPE
+
+```mermaid
+flowchart TD
+    I["Conversation and world reports"] --> W["Shared cognitive workspace"]
+    W <--> M["Memory and identity"]
+    W <--> A["Emotion and goals"]
+    M --> R["Attention and review"]
+    A --> R
+    R --> V["Companion · Observer · Research"]
+    V --> B["Body preview and cues"]
+    B -.-> F["Future voice and movement"]
+```
+
+*Conceptual map of the system.* The workspace connects records across modules. Companion displays body cues even when the avatar is offline. SAPE Brain visualizes those connections. Lights represent logged software events, and the capacity charts count retained records.
+
+| System | What to look for |
 |:---|:---|
-| **Receive an experience** | A conversation, reading, draft or reflection can supply a dated record. SAPE distinguishes a reported event from its own interpretation and from an invented scene. |
-| **Assess what matters** | Related experiences, expectations, goals and current needs can affect Ava’s simulated reactions. The same setback can invite reflection in one context and exploration in another. |
-| **Choose what to carry forward** | Ava can keep a meaningful memory, reopen an unresolved question, choose a local writing goal, offer a chat opening or stay quiet. Each opportunity depends on the available sources and the system’s schedule and limits. |
-| **Generate and check a response** | A local language model writes replies, creative work and reflections from selected context. Software checks available evidence and records outcomes where it can. A draft can be revised, accepted or set aside. |
-| **Learn from the record** | Saved memories, recurring choices and later corrections can shape the next decision. Observer lets a reader trace a result back to its sources. The model weights stay the same as the profile develops. |
+| Memory and Selfhood | A remembered moment, its source and how it relates to an ongoing goal or a developing preference. |
+| Emotion and personality | How two situations can produce different simulated reactions, and how the resting level changes over time. |
+| Attention and agency | Why a question resurfaced, why a writing project paused, and whether a planned step actually happened. |
+| World awareness and metacognition | Where a claim came from, what conflicts with it and which conclusions need another check. |
+| Learning research | Whether measured outcomes can support a tentative preference. This experiment runs separately from conversation. |
 
-The **shared cognitive workspace** is where these systems meet. A reading can spark a question, a question can lead to a writing project, and a correction can change which action is eligible next. Brain shows the recorded route. Reports compare what happened over time.
+## SAPE in action
 
-## The road toward sentience
+### Follow one correction
 
-By *sentience* we mean the capacity for subjective experience. SAPE can record how disappointment changes simulated state and affects a choice. Whether Ava feels disappointment is a separate, open question. The project studies behavior we can inspect and repeat while asking what stronger evidence would require.
+A fictional visitor asks Ava to remember that a garden kite is ready. A setback and two corrections follow. Compare the saved note in **Chat**, the interpretation in **Life story** and the recorded event in **Brain**. A second fictional profile supplies the orchard, town and ethical examples.
 
-| Research question | What we can already observe | What we would test next |
-|:---|:---|:---|
-| **Does experience shape an individual?** | Recurring interests affect which subjects Ava explores. Her memories and relationship history influence replies. | Give two equivalent profiles different histories. Compare recurring choices across subjects and after long gaps. |
-| **Does she know her own limits?** | A self-description can be compared with the sources available to the system. Review can flag a possible mistake. | Remove, contradict or rephrase the evidence. See whether Ava recognizes when she should revise a claim or suspend judgment. |
-| **Can she pursue goals over time?** | Agency distinguishes a saved goal, a draft, acceptance, suspension and retirement. | Interrupt a long project, then introduce a new opportunity. Compare what Ava resumes or sets aside, and why. |
-| **Can different systems form a coherent history?** | Life story, Brain and Reports connect observations from different views. | Run a scenario that changes a belief, a goal and a relationship interpretation. Check whether each system preserves the correction and its source. |
+**18 individual screenshots · 2 January 2027 · SAPE build `90a25d0`**
 
-### How individuality can emerge
+Both profiles used scripted replies. The model name in Chat identifies the configuration. No live model generated these examples. Select any image to open its full-size PNG.
 
-Imagine two Avas with the same starting model. One repeatedly chooses stories about forests and keeps returning to questions about growth. The other spends weeks comparing reports and refining explanations. Presented with the same garden, one might write a fable and the other might ask which account of the garden is reliable. Repeating that experiment across topics would help distinguish a lasting preference from a single generated answer.
+**Companion** · [Chat](assets/readme/chat.png) · [Bond](assets/readme/bond.png) · [Body](assets/readme/body.png)
 
-Ava can develop interests through independent choices and recorded experience. A profile holds what she remembers, what she is working on and which positions she has revised. That continuity gives us something we can follow over time. **Our research question is whether it can grow into a stable yet changing individuality.**
+**Observer** · [Overview](assets/readme/overview.png) · [State](assets/readme/state.png) · [Emotions](assets/readme/emotions.png) · [Thoughts](assets/readme/thoughts.png) · [Agency](assets/readme/agency.png) · [Dreams](assets/readme/dreams.png) · [World](assets/readme/world.png) · [Philosophy](assets/readme/philosophy.png) · [Morals](assets/readme/morals.png) · [Personality](assets/readme/personality.png) · [Life story](assets/readme/life-story.png) · [Reports](assets/readme/reports.png)
 
-## Inside Observer
+**Research** · [Brain](assets/readme/brain.png) · [Review](assets/readme/review.png) · [Development](assets/readme/development.png)
 
-Start with **Observer → Overview**. In the example below, the current focus is clarification. The last recorded reason points to a recalled interpretation. Those two fields can describe different moments.
+### Companion
 
-[![Activity overview on desktop](assets/overview-desktop.png)](assets/overview-desktop.png)
+#### Chat
 
-*2 January 2027 · Working Observer research build · Synthetic profile and scripted conversation.* [Open the mobile capture](assets/overview-mobile.png). Earlier screenshots throughout this guide illustrate individual features and may show the former navigation.
+[![Companion · Chat view in SAPE](assets/readme/chat.png)](assets/readme/chat.png)
 
-### Companion · Talk with Ava
+The kite note is saved for later. The garden suggestion has an expiry date. The visitor can forget either entry.
 
-| View | What it does |
-|:---|:---|
-| **Chat** | Streams replies from a local model. Relevant memories, recent conversation and simulated state influence the response. Ava can offer a local opening about an idea, discovery or project, or stay quiet. The user can dismiss an opening or turn starters off. |
-| **Bond** | Tracks simulated trust, attachment and familiarity from different types of shared experience. A clarification request can link to a possible confirmation. The user can exclude a misattributed signal and inspect the source. |
-| **Body** | Shows simulated signals available to an optional avatar. The mind can run without the avatar. Facial performance remains unverified. |
-
-### Observer · Follow an activity
-
-| View | What it does |
-|:---|:---|
-| **Overview** | Separates current focus from the last recorded reason, plans and completed activity. Follow a link to inspect the supporting event. |
-| **State** | Shows current simulated feelings, 20 emotions, 15 needs and 15 motivations. Short intentions can guide the next response. The activity timeline and last-reply cue show why a particular style or activity was selected. |
-| **Emotions** | Shows dated reactions, resting levels and recovery. Related memories, expectations, goals and needs help explain why two otherwise similar events can affect Ava differently. Current influence weights appear separately from recorded changes. |
-| **Thoughts** | Keeps journal entries and open questions across sessions. A thread can preserve competing reports, resume after a pause or lead to a reversible comparison against a writing step. Quiet periods leave gaps in the journal. |
-| **Agency** | Compares feasible intentions and chooses one local writing project or waits. A project has milestones, saved drafts and reviews. The archive distinguishes planned work from actual attempts and accepted contributions. |
-| **Dreams** | Combines retained sources into explicitly fictional scenes. A night scene can feed a daytime possibility. Ava can compare two writing directions, choose one or set both aside. Later links show when a chosen idea actually reached a journal entry or plan. |
-| **World** | Summarizes an article, proposes a view and counterargument, and records what might change that view. Independent discovery compares two publishers when a suitable pair is available. Ethics, philosophy, existence, humanity and AI each receive priority. |
-| **Philosophy** | Preserves evolving answers to eight existential questions. Fifteen perspectives include identity, free will, conscience, vulnerability, nostalgia, love, mortality, purpose, spirituality and subjective experience. Earlier versions help explain how a position changed. |
-| **Morals** | Weighs honesty, care, autonomy, privacy, fairness and accountability in concrete dilemmas. A case compares choices, affected people and possible consequences. New reported outcomes can prompt a revision while the earlier judgment stays visible. |
-| **Personality** | Follows developing tendencies in imagination, inquisitiveness, contemplation, attentiveness and precision. Independent choices and repeated subjects can shape interests. Ava’s notebook preserves short creative pieces. |
-| **Life story** | Selects moments and turning points from eligible experiences. Later interpretations sit alongside original accounts and retained source links. Conflicts can remain open. |
-| **Reports** | Summarizes attempts, accomplishments, learning and open questions in 24-hour reports and weekly, monthly and yearly retrospectives. The autobiography groups retained experiences by day and connects them to longer chapters. |
-
-| [Dreams · An imagined forest council](assets/dream-paths.png) | [Agency · An intention becomes a project](assets/intentions.png) |
-|:---|:---|
-| [![Two creative directions, with the second selected](assets/dream-paths.png)](assets/dream-paths.png) | [![Agency showing a chosen intention, a draft and remaining steps](assets/intentions.png)](assets/intentions.png) |
-
-### Research · Check the evidence
-
-| View | What it does |
-|:---|:---|
-| **Brain** | Visualizes recorded activity across Memory, Attention, Emotion, Agency, Bond, Self, Imagination, World, Review and Morals. Replay follows an existing record. Capacity charts describe stored records and configured limits. |
-| **Review** | Flags possible mistakes, overconfidence or bias, and records an alternative approach. Narrow checks on later replies can show a match, a miss or an unclear result. Review compares an actual response with the conditions of that check. |
-| **Development** | Compares twelve criteria across equivalent periods. Recorded observations, insufficient evidence and unavailable measurements appear separately. Each observation is a starting point for a repeatable test. |
+*Garden kite · Fictional profile · 2 January 2027 · `90a25d0`*
 
 <details>
-<summary><strong>See all twelve research criteria</strong></summary>
+<summary><strong>Bond</strong> · Open screenshot</summary>
 
-| Criterion | Example observation |
-|:---|:---|
-| Self-model | Dated answers about identity |
-| Persistent identity | Revisions to an earlier identity answer |
-| Autonomy | A saved project plan chosen by Ava |
-| Emotional complexity | A recorded influence affecting several dimensions |
-| Episodic memory | A new interpretation linked to an earlier event |
-| Metacognition | A saved review finding |
-| Curiosity | An independently discovered reading |
-| Intrinsic motivation | A draft saved hours after a project began |
-| Social intelligence | A clarification request or confirmation of understanding |
-| Creativity | A notebook piece or imagined scene |
-| Subjective preferences | A topic chosen independently more than once |
-| Temporal awareness | A memory revisited a day or more after its original event |
+#### Bond
 
-The counts measure retained records. More activity can reflect more opportunities rather than greater ability. [See the Development panel](assets/development.png)
+[![Companion · Bond view in SAPE](assets/readme/bond.png)](assets/readme/bond.png)
+
+Five exchanges contribute to simulated trust, attachment and familiarity. The visitor can inspect and exclude a signal.
+
+*Garden kite · Fictional profile · 2 January 2027 · `90a25d0`*
 
 </details>
 
-## Five phases
+#### Body
 
-![The Mind, the Body, the Life, Individuality and the Ecosystem](assets/phases.svg)
+[![Companion · Body view in SAPE](assets/readme/body.png)](assets/readme/body.png)
 
-| Phase | What we are building | Status |
-|:---|:---|:---|
-| **01 · The Mind** | A persistent artificial personality with memory, emotions, thought, agency, relationships and self-reflection. | **Current · 1.7.** Eight milestones run together. |
-| **02 · The Body** | A photorealistic presence with expressive gaze, movement and voice. The first integration question is how a recorded state can drive a repeatable expression. | **Separate development track.** Phase 1 runs independently. |
-| **03 · The Life** | A setting for routines, hobbies and interruptions that can become new experiences. | **Planned.** The current local rhythm offers a starting point. |
-| **04 · Individuality** | Compare independently developed profiles. Study what persists across unfamiliar situations and what changes through experience. | **Planned.** The current profile contains early mechanisms for continuity and developing preferences. |
-| **05 · The Ecosystem** | Explore access across devices, interactions with other agents and specialized real-world applications. | **Planned.** Each application would need its own evidence and safeguards. |
+Ava_02 is a MetaHuman Creator still. The panel shows calculated motion targets with no avatar connected. Facial animation remains unverified.
 
-[Read the roadmap](ROADMAP.md) · [Trace development from Alpha 0.1](CHANGELOG.md)
+*Garden kite · Fictional profile · 2 January 2027 · `90a25d0`*
 
-## SAPE Care sneak peek
+### Observer
 
-A tablet and smartphone concept for optional companionship in care settings. The dedicated preview includes human and animal avatars, sixteen fictional scenarios and a proposed path for research and evaluation.
+#### Overview
 
-[![Concept artwork of human and animal avatars on a bedside tablet and phone](assets/care-hero.png)](care/README.md)
+[![Observer · Overview view in SAPE](assets/readme/overview.png)](assets/readme/overview.png)
 
-[Explore the SAPE Care showcase →](care/README.md)
+The current focus is clarification. The next writing step belongs to “Two views of one kite.” The history shows which work has already happened.
+
+*Garden kite · Fictional profile · 2 January 2027 · `90a25d0`*
+
+<details>
+<summary><strong>State</strong> · Open screenshot</summary>
+
+#### State
+
+[![Observer · State view in SAPE](assets/readme/state.png)](assets/readme/state.png)
+
+A simulated blend of connection and calm suggests a warmer, steadier reply. The bars separate emotions, needs and motivations.
+
+*Garden kite · Fictional profile · 2 January 2027 · `90a25d0`*
+
+</details>
+
+#### Emotions
+
+[![Observer · Emotions view in SAPE](assets/readme/emotions.png)](assets/readme/emotions.png)
+
+The resting level for simulated awe moves from 21 to 23. Its current value is 27. The chart preserves the changes recorded at the time.
+
+*Garden kite · Fictional profile · 2 January 2027 · `90a25d0`*
+
+<details>
+<summary><strong>Thoughts</strong> · Open screenshot</summary>
+
+#### Thoughts
+
+[![Observer · Thoughts view in SAPE](assets/readme/thoughts.png)](assets/readme/thoughts.png)
+
+Which account of the kite is best supported? An open question links the initial report to feedback from a local writing task.
+
+*Garden kite · Fictional profile · 2 January 2027 · `90a25d0`*
+
+</details>
+
+<details>
+<summary><strong>Agency</strong> · Open screenshot</summary>
+
+#### Agency
+
+[![Observer · Agency view in SAPE](assets/readme/agency.png)](assets/readme/agency.png)
+
+The writing project has a chosen intention, a draft and a planned next step. A scheduled session is still only a plan.
+
+*Garden kite · Fictional profile · 2 January 2027 · `90a25d0`*
+
+</details>
+
+<details>
+<summary><strong>Dreams</strong> · Open screenshot</summary>
+
+#### Dreams
+
+[![Observer · Dreams view in SAPE](assets/readme/dreams.png)](assets/readme/dreams.png)
+
+A fictional council of trees draws on an orchard memory and a reading about a forest. The archive labels the scene as imagination.
+
+*Orchard · Fictional profile · 2 January 2027 · `90a25d0`*
+
+</details>
+
+<details>
+<summary><strong>World</strong> · Open screenshot</summary>
+
+#### World
+
+[![Observer · World view in SAPE](assets/readme/world.png)](assets/readme/world.png)
+
+A fictional town is weighing forest protection against housing. The source report, Ava’s provisional opinion and a counterargument remain separate.
+
+*Orchard · Fictional profile · 2 January 2027 · `90a25d0`*
+
+</details>
+
+<details>
+<summary><strong>Philosophy</strong> · Open screenshot</summary>
+
+#### Philosophy
+
+[![Observer · Philosophy view in SAPE](assets/readme/philosophy.png)](assets/readme/philosophy.png)
+
+“Who am I?” has a tentative answer grounded in one writing sample. The other seven questions remain open.
+
+*Orchard · Fictional profile · 2 January 2027 · `90a25d0`*
+
+</details>
+
+<details>
+<summary><strong>Morals</strong> · Open screenshot</summary>
+
+#### Morals
+
+[![Observer · Morals view in SAPE](assets/readme/morals.png)](assets/readme/morals.png)
+
+A fictional hiring dilemma weighs a friend’s privacy against fairness to an applicant. The record includes an alternative and a reason to reconsider.
+
+*Orchard · Fictional profile · 2 January 2027 · `90a25d0`*
+
+</details>
+
+<details>
+<summary><strong>Personality</strong> · Open screenshot</summary>
+
+#### Personality
+
+[![Observer · Personality view in SAPE](assets/readme/personality.png)](assets/readme/personality.png)
+
+Five observations suggest a leaning toward imagination. This short record cannot establish a lasting trait.
+
+*Garden kite · Fictional profile · 2 January 2027 · `90a25d0`*
+
+</details>
+
+#### Life story
+
+[![Observer · Life story view in SAPE](assets/readme/life-story.png)](assets/readme/life-story.png)
+
+Compare the original kite note with the later interpretation. The suggestion to check the wind was scripted for this demonstration.
+
+*Garden kite · Fictional profile · 2 January 2027 · `90a25d0`*
+
+<details>
+<summary><strong>Reports</strong> · Open screenshot</summary>
+
+#### Reports
+
+[![Observer · Reports view in SAPE](assets/readme/reports.png)](assets/readme/reports.png)
+
+This daily report includes a reading, a memory and a reflection. It records zero completed projects and identifies the missing comparison period.
+
+*Orchard · Fictional profile · 2 January 2027 · `90a25d0`*
+
+</details>
+
+### Research
+
+#### SAPE Brain
+
+[![Research · Brain view in SAPE](assets/readme/brain.png)](assets/readme/brain.png)
+
+Follow event 10 through Bond, Memory and Emotion. Integrated Selfhood still has insufficient evidence for a broader conclusion.
+
+*Garden kite · Fictional profile · 2 January 2027 · `90a25d0`*
+
+<details>
+<summary><strong>Review</strong> · Open screenshot</summary>
+
+#### Review
+
+[![Research · Review view in SAPE](assets/readme/review.png)](assets/readme/review.png)
+
+Two visitors liked a garden. A scripted self-review challenges the leap from those two comments to support across the entire village.
+
+*Orchard · Fictional profile · 2 January 2027 · `90a25d0`*
+
+</details>
+
+<details>
+<summary><strong>Development</strong> · Open screenshot</summary>
+
+#### Development
+
+[![Research · Development view in SAPE](assets/readme/development.png)](assets/readme/development.png)
+
+Twelve criteria compare retained observations across two daily windows. Missing evidence is visible. The counts cannot establish sentience.
+
+*Garden kite · Fictional profile · 2 January 2027 · `90a25d0`*
+
+</details>
+
+[Explore the full repository guide →](GUIDE.md)
+
+### Experiential learning research
+
+Two displays agree that six items are in stock. They might be independent, or both might repeat the same error. We recorded a forecast, then checked the stock against an independent reconstruction of additions and removals.
+
+Across four fictional histories, the comparison favored separate feeds when they were more reliable and shared feeds when the results reversed. It withheld a preference when results were tied or evidence was sparse. We supplied the comparison procedure without telling it which feed should win.
+
+**The limit matters.** All 16 decisions deferred. Fourteen outcomes passed verification and two inconsistent counts were quarantined. No later decision tested whether the preference helped. [Inspect the four histories and their measurements](https://github.com/SkelleEspe/SAPE-Development/blob/main/AGI_RESEARCH.md)
+
+## Research status
+
+| Area | Evidence through 2 January 2027 |
+|:---|:---|
+| Software regression checks | 284 isolated tests passed. These check implementation behavior. |
+| Cognitive coordination | Scripted checks improved from 1/4 to 4/4 across four matched pairs. |
+| Source integrity | 6/8 → 8/8 checks passed, including correction, expiry and forgetting. |
+| Memory retrieval | Relevant results rose from 3/8 to 8/8. Misleading inclusions fell from 8/8 to 0/8. Retrieval latency remains unresolved. |
+| Observation independence | 1,000 reads left a frozen state unchanged. Simulated schedules matched across viewing conditions. Sustained live concurrency needs testing. |
+| Verified outcomes | 4/4 expected preference patterns appeared in an offline prototype. No integration into live conversation. |
+| Transfer | An early test supplied the lesson. In the corrected baseline, retrieval failed on 16/16 unfamiliar probes. No supported decision followed, so downstream reasoning remains unassessed. |
+| Long-term autonomy | Continuous, self-directed learning across unfamiliar tasks remains unverified. |
+
+### From experience to intelligence
+
+```mermaid
+flowchart TD
+    A["Experience"] --> B["Retained source evidence"]
+    B --> C["Independent outcome check"]
+    C --> D["Tentative preference"]
+    D -.-> E["Unfamiliar situation"]
+    E -.-> F["Evaluate the choice"]
+    F -.-> D
+```
+
+*Solid arrows show the narrow offline pilot. Dotted arrows show the proposed transfer study.* An independent evaluator must prepare unseen cases. The study will compare baseline retrieval, the experience-based candidate and that same candidate with its learned influence switched off. No held-out results are available.
+
+## Research roadmap
+
+| Stage | Position |
+|:---|:---|
+| 01 · Foundation | Persistent identity, source-linked memories and simulated personality are implemented. |
+| 02 · Cognitive integration | Shared attention and evidence routes passed bounded tests. |
+| 03 · Independent runtime | Controlled tests separated observation from scheduled activity. |
+| 04 · Experiential learning | The inventory pilot demonstrated a reversible association. |
+| 05 · Generalization | Awaiting independent case preparation for the held-out comparison. |
+| 06 · Adaptive autonomy | Future work will test whether verified learning can improve sustained goals under human control. |
+| 07 · Artificial individuality | Long-term work connects cognitive development with a body, a voice and daily life. |
+
+[Explore the five development phases](https://github.com/SkelleEspe/SAPE-Development/blob/main/ROADMAP.md)
+
+## SAPE Care
+
+Could a person spending weeks in hospital choose a familiar conversational presence on a tablet or phone? SAPE Care explores optional conversation, shared activities and continuity with a human or animal avatar.
+
+[![Concept artwork of a tablet with a human companion and a phone with an animal companion](https://raw.githubusercontent.com/SkelleEspe/SAPE-Development/main/assets/care-hero.png)](https://github.com/SkelleEspe/SAPE-Development/blob/main/care/README.md)
+
+*Concept artwork only.* The idea is to complement human contact. People should be able to decline, pause or withdraw. SAPE Care is neither deployed nor clinically validated. It cannot provide diagnosis, treatment, clinical monitoring or emergency support.
+
+[Visit the concept gallery, avatar options and 16 fictional cases →](https://github.com/SkelleEspe/SAPE-Development/blob/main/care/README.md)
+
+## Research ethics and accountability
+
+- **Human control.** Require permission for consequential actions and preserve pause, stop and withdrawal.
+- **Privacy.** Keep personal histories out of demonstrations. Withdraw conclusions that lose essential support after deletion.
+- **Reproducibility.** Freeze criteria before testing, use matched controls and report failures alongside successes.
+- **Responsible ambition.** Increase oversight as capabilities grow. Keep simulated behavior distinct from evidence of subjective experience.
+
+## Follow the development
+
+[AGI research status](https://github.com/SkelleEspe/SAPE-Development/blob/main/AGI_RESEARCH.md) · [Development log](https://github.com/SkelleEspe/SAPE-Development/blob/main/CHANGELOG.md) · [Roadmap](https://github.com/SkelleEspe/SAPE-Development/blob/main/ROADMAP.md) · [SAPE Care](https://github.com/SkelleEspe/SAPE-Development/blob/main/care/README.md) · [Back to top](#project-singularity)
+
+The public showcase documents experiments, interfaces and open questions. It distributes no software or public trials.

@@ -47,7 +47,7 @@ The milestones below follow the project in order, from the first local Ava simul
 | **1.6 · Morals** | Required a matching excerpt from a reported outcome, avoided ambiguous follow-up assignment and added role reversal, repair and Brain links. |
 | **1.7 · Dreams** | Compared two creative paths, allowed both to be set aside, linked fiction to its sources and kept recognized fictional exchanges out of factual notes. |
 
-The consolidated **SAPE 1.7** baseline passed **260 automated tests** on a blank export. The [screenshots and worked cases](README.md#follow-one-correction) illustrate software behavior from disposable profiles. Live model outputs vary.
+The consolidated **SAPE 1.7** baseline passed **260 automated tests** on a blank export. The [screenshots and worked cases](GUIDE.md#follow-one-correction) illustrate software behavior from disposable profiles. Live model outputs vary.
 
 ## Public showcase
 
@@ -59,3 +59,7 @@ The consolidated **SAPE 1.7** baseline passed **260 automated tests** on a blank
 - Reorganized 18 views into Companion, Observer and Research. Added [desktop](assets/overview-desktop.png) and [mobile](assets/overview-mobile.png) examples using fictional data.
 - Separated observation from scheduled activity and tested source corrections, retrieval and withdrawal of support.
 - Added [Breaking the Limits of AI](README.md#breaking-the-limits-of-ai) and an [AGI research record](AGI_RESEARCH.md) covering both improved recall and a failed transfer baseline.
+
+## 2 January 2027 · Illustrated research overview
+
+The [project overview](README.md) follows two fictional profiles through all 18 interface views. Two diagrams distinguish the working system from the proposed transfer study. The [full guide](GUIDE.md) preserves the previous detailed walkthrough.
